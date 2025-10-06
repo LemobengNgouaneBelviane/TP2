@@ -1,0 +1,14 @@
+artifact_uri: file:///home/atabong/Documents/projet/Deep%20Learning/TP%202/mlruns/0/0a51fc0edd784f1b85054a40ac65d229/artifacts
+end_time: 1759691702685
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0a51fc0edd784f1b85054a40ac65d229
+run_name: Optimizer_Comparison_ RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759691683230
+status: 3
+tags: []
+user_id: atabong

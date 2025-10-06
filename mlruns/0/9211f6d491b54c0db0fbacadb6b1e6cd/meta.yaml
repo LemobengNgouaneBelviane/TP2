@@ -1,0 +1,14 @@
+artifact_uri: file:///home/atabong/Documents/projet/Deep%20Learning/TP%202/mlruns/0/9211f6d491b54c0db0fbacadb6b1e6cd/artifacts
+end_time: 1759691724080
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9211f6d491b54c0db0fbacadb6b1e6cd
+run_name: Optimizer_Comparison_ Adam
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759691702688
+status: 3
+tags: []
+user_id: atabong

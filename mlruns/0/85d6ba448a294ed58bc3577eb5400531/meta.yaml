@@ -1,0 +1,14 @@
+artifact_uri: file:///home/atabong/Documents/projet/Deep%20Learning/TP%202/mlruns/0/85d6ba448a294ed58bc3577eb5400531/artifacts
+end_time: 1759691683227
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 85d6ba448a294ed58bc3577eb5400531
+run_name: Optimizer_Comparison_ SGD_with_momentum
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759691664250
+status: 3
+tags: []
+user_id: atabong
